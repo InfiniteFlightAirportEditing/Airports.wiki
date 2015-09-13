@@ -16,4 +16,12 @@ What happened here? Both Person A and Person B had the same repository version i
 4. Click "Save"
 5. Click "Replace"
 
-This will replace Person B's old repository with the new one, containing Person A's changes
+This will replace Person B's old repository with the new one, containing Person A's changes.
+
+###What this means for you###
+
+What you should do is reclone the repository and write down the date you did it. Now anytime you want to make changes to an airport, go to the [Repository Homepage](https://github.com/InfiniteFlightAirportEditing/Airports) and click the region your airport is in and then the airport you plan on editing. Look for the date it was last modified. 
+
+If it was last modified before the last time you cloned the repository, you can move on to editing the airport. 
+<br>
+**If it was last modified *after* the last time you cloned the repository, you MUST reclone the repository before editing that airport!** If you do not reclone the repository prior to editing the airport, your changes will overwrite the original file, and the work the person before you put in to that airport will be lost!
