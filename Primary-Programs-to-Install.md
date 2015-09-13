@@ -19,9 +19,11 @@ The following applications & programs are primarily used to edit airports for In
 
 Other applications that are optional but do help sometimes:
 
-[GitHub Desktop](https://desktop.github.com)
+[GitHub Desktop](https://desktop.github.com) (For committing apt.dat files to the /Airports repository)
 <br>
-[Google Earth Pro](https://www.google.com/earth/download/gep/agree.html)
+[Google Earth Pro](https://www.google.com/earth/download/gep/agree.html) (To see an airport using Google's scenery in case WEDBing scenery tiles are unavailable)
+<br>
+[Atom](https://atom.io) (A text editor for OS X used to update code in the /Navigation repository, or edit general files such as this one)
 
 
 ----------
