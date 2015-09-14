@@ -9,7 +9,7 @@ The following applications & programs are primarily used to edit airports for In
 <br>
 [WED (World Editor)](http://developer.x-plane.com/tools/worldeditor/)
 <br>
-[WED (World Editor Beta)](http://jpapps.co.uk/wed/wedbeta.zip)
+[WED (World Editor Beta)](http://jpapps.co.uk/wedbeta/wedbeta.zip)
 <br>
 [Java](https://www.java.com/en/download/manual.jsp)
 <br>
