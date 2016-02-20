@@ -34,4 +34,4 @@ Other applications that are optional but do help sometimes:
 Remember to download the latest versions available (even if they are beta versions) unless otherwise noted.
 <br>
 <br>
-[Details on Getting Started](https://community.infinite-flight.com/t/airport-editing-getting-started/266) (You must have access to the **Developer** category in the Infinite Flight Community to visit this link!
+[Details on Getting Started](https://community.infinite-flight.com/t/airport-editing-getting-started/266)
