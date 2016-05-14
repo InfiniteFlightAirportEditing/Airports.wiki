@@ -13,8 +13,7 @@ The following applications & programs are primarily used to edit airports for In
 <br>
 [Java](https://www.java.com/en/download/manual.jsp)
 <br>
-[WEDBing](https://drive.google.com/folderview?id=0BzDzzJZoOq2SflppSzVhQUFZUWtZNS1zV3hpTjBsN0QxdWkzci1EcmpzZWtreFBqbk5sUjA&usp=sharing) (You might want to install 0.0.7. It works fine and it's the latest version that successfully recognizes my X-Plane folder!)
-
+[WEDBing](https://drive.google.com/folderview?id=0BzDzzJZoOq2SflppSzVhQUFZUWtZNS1zV3hpTjBsN0QxdWkzci1EcmpzZWtreFBqbk5sUjA&usp=sharing) (Make sure you get v1.0.1, it is very stable!)
 
 ----------
 
