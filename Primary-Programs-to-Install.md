@@ -24,7 +24,7 @@ Other applications that are optional but do help sometimes:
 <br>
 [Google Earth Pro](https://www.google.com/earth/download/gep/agree.html) (To see an airport using Google's scenery in case WEDBing scenery tiles are unavailable)
 <br>
-[Atom](https://atom.io) (A text editor for OS X used to update code in the /Navigation repository, or edit general files such as this one)
+[Atom](https://atom.io) for OSX or [Notepad++] (https://notepad-plus-plus.org/) for Windows (Text editors used to update code in the /Navigation repository, or edit general files such as this one)
 
 
 ----------
