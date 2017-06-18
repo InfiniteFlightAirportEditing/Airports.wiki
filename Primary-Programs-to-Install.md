@@ -9,11 +9,9 @@ The following applications & programs are primarily used to edit airports for In
 <br>
 [WED (World Editor)](http://developer.x-plane.com/tools/worldeditor/)
 <br>
-[WED (World Editor Beta)](http://jpapps.co.uk/wedbeta/wedbeta.zip)
-<br>
 [Java](https://www.java.com/en/download/manual.jsp)
 <br>
-[WEDBing](https://drive.google.com/folderview?id=0BzDzzJZoOq2SflppSzVhQUFZUWtZNS1zV3hpTjBsN0QxdWkzci1EcmpzZWtreFBqbk5sUjA&usp=sharing) (Make sure you get v1.0.1, it is very stable!)
+[WED-O-Maker](https://drive.google.com/folderview?id=0BzDzzJZoOq2SflppSzVhQUFZUWtZNS1zV3hpTjBsN0QxdWkzci1EcmpzZWtreFBqbk5sUjA&usp=sharing)
 
 ----------
 
@@ -24,7 +22,8 @@ Other applications that are optional but do help sometimes:
 <br>
 [Google Earth Pro](https://www.google.com/earth/download/gep/agree.html) (To see an airport using Google's scenery in case WEDBing scenery tiles are unavailable)
 <br>
-[Atom](https://atom.io) for OSX or [Notepad++] (https://notepad-plus-plus.org/) for Windows (Text editors used to update code in the /Navigation repository, or edit general files such as this one)
+[SASPlanet](http://www.sasgis.org/programs/sasplanet/nightly.php) (Windows only, used to get Scenery)
+
 
 
 ----------
