@@ -1,30 +1,26 @@
-<img src="http://3.bp.blogspot.com/-fKTKY3P8Ie0/U74Ufh1kIhI/AAAAAAAAAdI/TJyapM-vsSo/s1600/InfiniteFlightLogo450x180.png" />
+<img src="https://github.com/InfiniteFlightAirportEditing/Airports/blob/master/ifae-banner.png" />
 
-#Primary Programs to Install#
+# Primary Programs to Install
+
 The following applications & programs are primarily used to edit airports for Infinite Flight. Links are attached to names.
 
 ----------
 
-[X-Plane 10 (Demo or Full version)](http://www.x-plane.com/downloads/x-plane_10_demo/)
-<br>
 [WED (World Editor)](http://developer.x-plane.com/tools/worldeditor/)
 <br>
-[Java](https://www.java.com/en/download/manual.jsp)
+[SASPlanet](http://www.sasgis.org/programs/sasplanet/nightly.php) (Windows and Linux only, used to get Scenery)
 <br>
-[WED-O-Maker](https://drive.google.com/folderview?id=0BzDzzJZoOq2SflppSzVhQUFZUWtZNS1zV3hpTjBsN0QxdWkzci1EcmpzZWtreFBqbk5sUjA&usp=sharing)
+[WED-O-Maker](https://drive.google.com/folderview?id=0BzDzzJZoOq2SflppSzVhQUFZUWtZNS1zV3hpTjBsN0QxdWkzci1EcmpzZWtreFBqbk5sUjA&usp=sharing) (SASPlanet alternative for users of Mac)
+<br>
+[Java](https://www.java.com/en/download/manual.jsp) (Required when using WED-o-Maker)
 
 ----------
-
 
 Other applications that are optional but do help sometimes:
 
 [GitHub Desktop](https://desktop.github.com) (For committing apt.dat files to the /Airports repository)
 <br>
-[Google Earth Pro](https://www.google.com/earth/download/gep/agree.html) (To see an airport using Google's scenery in case WEDBing scenery tiles are unavailable)
-<br>
-[SASPlanet](http://www.sasgis.org/programs/sasplanet/nightly.php) (Windows only, used to get Scenery)
-
-
+[Google Earth Pro](https://www.google.com/earth/download/gep/agree.html) (To see an airport using Google's scenery in case SASPlanet/WED-o-Maker scenery tiles are unavailable)
 
 ----------
 
@@ -32,4 +28,6 @@ Other applications that are optional but do help sometimes:
 Remember to download the latest versions available (even if they are beta versions) unless otherwise noted.
 <br>
 <br>
-[Details on Getting Started](https://community.infinite-flight.com/t/airport-editing-getting-started/266)
+[Details on Getting Started](https://community.infinite-flight.com/t/getting-started-with-infinite-flight-airport-editing/147203/3)
+<br>
+Check out our [Beginner's Guide](http://airportediting.com/docs/IFAE_Beginners_Guide.pdf)
