@@ -16,7 +16,6 @@ For all available video tutorials, check our [YouTube channel](https://www.youtu
 Check the following pages for information on the airport you are editing
 <br>
 www.worldaerodata.com<br>
-www.skyvector.com<br>
 www.aircharts.org<br>
 www.airnav.com (US and Canada only)<br>
 www.rocketroute.com<br>
@@ -25,7 +24,7 @@ www.opennav.com<br>
 www.airportnavfinder.com<br>
 ## Joining the Editing Team
 
-To join us, send a mail to airports@liveflightapp.com. Please include some information about yourself and why you want to join the team.
+To join us, send a mail to contact@airportediting.com. Please include some information about yourself and why you want to join the team.
 <br>
 Make sure to check the ["Getting started" topic](https://community.infinite-flight.com/t/getting-started-with-infinite-flight-airport-editing/147203) and tutorials before joining!
 
